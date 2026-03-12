@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <meta name="theme-color" content="#ff2d55">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="apple-mobile-web-app-title" content="Aforo">
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="description" content="Compra entradas para los mejores conciertos y eventos en vivo">
+    <title>Eventos - Aforo</title>
+    <link rel="manifest" href="manifest.json">
+    <link rel="apple-touch-icon" href="icons/icon.svg">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container header-content">
+            <a href="index.html" class="logo">
+                <i class="fa-solid fa-ticket"></i>
+                <span>Aforo</span>
+            </a>
+            <nav class="nav">
+                <a href="index.html">Inicio</a>
+                <a href="eventos.html">Todos los eventos</a>
+                <a href="index.html#proximos">Próximos</a>
+                <a href="index.html#contacto">Contacto</a>
+            </nav>
+            <button class="menu-toggle">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+        </div>
+    </header>
+
+    <section class="page-header">
+        <div class="container">
+            <h1>Todos los Eventos</h1>
+            <p>Encuentra los mejores conciertos y asegura tus entradas</p>
+        </div>
+    </section>
+
+    <section class="events-page">
+        <div class="container">
+            <div class="filters">
+                <button class="filter-btn active">Todos</button>
+                <button class="filter-btn">Rock</button>
+                <button class="filter-btn">Pop</button>
+                <button class="filter-btn">Hip Hop</button>
+                <button class="filter-btn">Electrónica</button>
+            </div>
+
+            <div class="events-list">
+                <article class="event-row">
+                    <div class="event-row-date">
+                        <span class="day">28</span>
+                        <span class="month">Feb</span>
+                        <span class="year">2026</span>
+                    </div>
+                    <div class="event-row-image">
+                        <img src="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?w=200&h=150&fit=crop" alt="Imagine Dragons">
+                    </div>
+                    <div class="event-row-info">
+                        <span class="genre">Rock</span>
+                        <h3>Imagine Dragons</h3>
+                        <p><i class="fa-solid fa-location-dot"></i> WiZink Center - Madrid</p>
+                        <p><i class="fa-regular fa-clock"></i> 21:00h</p>
+                    </div>
+                    <div class="event-row-price">
+                        <span class="price">€75</span>
+                        <button class="btn btn-primary">Comprar</button>
+                    </div>
+                </article>
+
+                <article class="event-row">
+                    <div class="event-row-date">
+                        <span class="day">05</span>
+                        <span class="month">Mar</span>
+                        <span class="year">2026</span>
+                    </div>
+                    <div class="event-row-image">
+                        <img src="https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?w=200&h=150&fit=crop" alt="Bad Bunny">
+                    </div>
+                    <div class="event-row-info">
+                        <span class="genre">Reggaeton</span>
+                        <h3>Bad Bunny</h3>
+                        <p><i class="fa-solid fa-location-dot"></i> Palau Sant Jordi - Barcelona</p>
+                        <p><i class="fa-regular fa-clock"></i> 22:00h</p>
+                    </div>
+                    <div class="event-row-price">
+                        <span class="price">€120</span>
+                        <button class="btn btn-primary">Comprar</button>
+                    </div>
+                </article>
+
+                <article class="event-row">
+                    <div class="event-row-date">
+                        <span class="day">10</span>
+                        <span class="month">Mar</span>
+                        <span class="year">2026</span>
+                    </div>
+                    <div class="event-row-image">
+                        <img src="https://images.unsplash.com/photo-1501386761578-eac5c94b800a?w=200&h=150&fit=crop" alt="Rosalía">
+                    </div>
+                    <div class="event-row-info">
+                        <span class="genre">Pop</span>
+                        <h3>Rosalía</h3>
+                        <p><i class="fa-solid fa-location-dot"></i> Palau Sant Jordi - Barcelona</p>
+                        <p><i class="fa-regular fa-clock"></i> 21:30h</p>
+                    </div>
+                    <div class="event-row-price">
+                        <span class="price">€90</span>
+                        <button class="btn btn-primary">Comprar</button>
+                    </div>
+                </article>
+
+                <article class="event-row">
+                    <div class="event-row-date">
+                        <span class="day">15</span>
+                        <span class="month">Mar</span>
+                        <span class="year">2026</span>
+                    </div>
+                    <div class="event-row-image">
+                        <img src="https://images.unsplash.com/photo-1429962714451-bb934ecdc4ec?w=200&h=150&fit=crop" alt="Arctic Monkeys">
+                    </div>
+                    <div class="event-row-info">
+                        <span class="genre">Rock</span>
+                        <h3>Arctic Monkeys</h3>
+                        <p><i class="fa-solid fa-location-dot"></i> Festival Mad Cool - Madrid</p>
+                        <p><i class="fa-regular fa-clock"></i> 20:00h</p>
+                    </div>
+                    <div class="event-row-price">
+                        <span class="price">€65</span>
+                        <button class="btn btn-primary">Comprar</button>
+                    </div>
+                </article>
+
+                <article class="event-row">
+                    <div class="event-row-date">
+                        <span class="day">22</span>
+                        <span class="month">Mar</span>
+                        <span class="year">2026</span>
+                    </div>
+                    <div class="event-row-image">
+                        <img src="https://images.unsplash.com/photo-1516450360452-9312f5e86fc7?w=200&h=150&fit=crop" alt="Ed Sheeran">
+                    </div>
+                    <div class="event-row-info">
+                        <span class="genre">Pop</span>
+                        <h3>Ed Sheeran</h3>
+                        <p><i class="fa-solid fa-location-dot"></i> Estadio La Cartuja - Sevilla</p>
+                        <p><i class="fa-regular fa-clock"></i> 21:00h</p>
+                    </div>
+                    <div class="event-row-price">
+                        <span class="price">€80</span>
+                        <button class="btn btn-primary">Comprar</button>
+                    </div>
+                </article>
+
+                <article class="event-row">
+                    <div class="event-row-date">
+                        <span class="day">05</span>
+                        <span class="month">Abr</span>
+                        <span class="year">2026</span>
+                    </div>
+                    <div class="event-row-image">
+                        <img src="https://images.unsplash.com/photo-1459749411175-04bf5292ceea?w=200&h=150&fit=crop" alt="Bruno Mars">
+                    </div>
+                    <div class="event-row-info">
+                        <span class="genre">Pop</span>
+                        <h3>Bruno Mars</h3>
+                        <p><i class="fa-solid fa-location-dot"></i> Estadio Metropolitan - Madrid</p>
+                        <p><i class="fa-regular fa-clock"></i> 21:30h</p>
+                    </div>
+                    <div class="event-row-price">
+                        <span class="price">€130</span>
+                        <button class="btn btn-primary">Comprar</button>
+                    </div>
+                </article>
+
+                <article class="event-row">
+                    <div class="event-row-date">
+                        <span class="day">12</span>
+                        <span class="month">Abr</span>
+                        <span class="year">2026</span>
+                    </div>
+                    <div class="event-row-image">
+                        <img src="https://images.unsplash.com/photo-1571266028243-3716f02d2d2e?w=200&h=150&fit=crop" alt="The Weeknd">
+                    </div>
+                    <div class="event-row-info">
+                        <span class="genre">R&B</span>
+                        <h3>The Weeknd</h3>
+                        <p><i class="fa-solid fa-location-dot"></i> Estadio Metropolitan - Madrid</p>
+                        <p><i class="fa-regular fa-clock"></i> 21:00h</p>
+                    </div>
+                    <div class="event-row-price">
+                        <span class="price">€95</span>
+                        <button class="btn btn-primary">Comprar</button>
+                    </div>
+                </article>
+
+                <article class="event-row">
+                    <div class="event-row-date">
+                        <span class="day">20</span>
+                        <span class="month">Abr</span>
+                        <span class="year">2026</span>
+                    </div>
+                    <div class="event-row-image">
+                        <img src="https://images.unsplash.com/photo-1514525253161-7a46d19cd819?w=200&h=150&fit=crop" alt="Kendrick Lamar">
+                    </div>
+                    <div class="event-row-info">
+                        <span class="genre">Hip Hop</span>
+                        <h3>Kendrick Lamar</h3>
+                        <p><i class="fa-solid fa-location-dot"></i> Bernabéu - Madrid</p>
+                        <p><i class="fa-regular fa-clock"></i> 21:30h</p>
+                    </div>
+                    <div class="event-row-price">
+                        <span class="price">€110</span>
+                        <button class="btn btn-primary">Comprar</button>
+                    </div>
+                </article>
+
+                <article class="event-row">
+                    <div class="event-row-date">
+                        <span class="day">28</span>
+                        <span class="month">Abr</span>
+                        <span class="year">2026</span>
+                    </div>
+                    <div class="event-row-image">
+                        <img src="https://images.unsplash.com/photo-1533174072545-7a4b6ad7a6c3?w=200&h=150&fit=crop" alt="Dua Lipa">
+                    </div>
+                    <div class="event-row-info">
+                        <span class="genre">Pop</span>
+                        <h3>Dua Lipa</h3>
+                        <p><i class="fa-solid fa-location-dot"></i> Palau Sant Jordi - Barcelona</p>
+                        <p><i class="fa-regular fa-clock"></i> 21:00h</p>
+                    </div>
+                    <div class="event-row-price">
+                        <span class="price">€85</span>
+                        <button class="btn btn-primary">Comprar</button>
+                    </div>
+                </article>
+
+                <article class="event-row">
+                    <div class="event-row-date">
+                        <span class="day">05</span>
+                        <span class="month">May</span>
+                        <span class="year">2026</span>
+                    </div>
+                    <div class="event-row-image">
+                        <img src="https://images.unsplash.com/photo-1506157786151-b8491531f063?w=200&h=150&fit=crop" alt="Coldplay">
+                    </div>
+                    <div class="event-row-info">
+                        <span class="genre">Rock</span>
+                        <h3>Coldplay</h3>
+                        <p><i class="fa-solid fa-location-dot"></i> Estadio La Cartuja - Sevilla</p>
+                        <p><i class="fa-regular fa-clock"></i> 20:30h</p>
+                    </div>
+                    <div class="event-row-price">
+                        <span class="price">€100</span>
+                        <button class="btn btn-primary">Comprar</button>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container footer-content">
+            <div class="footer-section">
+                <a href="index.html" class="logo">
+                    <i class="fa-solid fa-ticket"></i>
+                    <span>Aforo</span>
+                </a>
+                <p>Tu destino para las mejores entradas de conciertos y eventos en vivo.</p>
+                <div class="social-links">
+                    <a href="#"><i class="fa-brands fa-facebook"></i></a>
+                    <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                    <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#"><i class="fa-brands fa-youtube"></i></a>
+                </div>
+            </div>
+            <div class="footer-section">
+                <h4>Enlaces Rápidos</h4>
+                <a href="index.html">Inicio</a>
+                <a href="eventos.html">Eventos</a>
+                <a href="index.html#proximos">Próximos</a>
+                <a href="index.html#contacto">Contacto</a>
+            </div>
+            <div class="footer-section">
+                <h4>Ayuda</h4>
+                <a href="#">Preguntas Frecuentes</a>
+                <a href="#">Política de Devoluciones</a>
+                <a href="#">Términos y Condiciones</a>
+                <a href="#">Política de Privacidad</a>
+            </div>
+            <div class="footer-section">
+                <h4>Contacto</h4>
+                <p><i class="fa-solid fa-envelope"></i> info@ticketlive.com</p>
+                <p><i class="fa-solid fa-phone"></i> +34 900 123 456</p>
+                <p><i class="fa-solid fa-location-dot"></i> Madrid, España</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Aforo. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+    <script>
+        if ('serviceWorker' in navigator) {
+            navigator.serviceWorker.register('sw.js')
+                .then(reg => console.log('Service Worker registrado'))
+                .catch(err => console.log('Service Worker error:', err));
+        }
+    </script>
+</body>
+</html>

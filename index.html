@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <meta name="theme-color" content="#ff2d55">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="apple-mobile-web-app-title" content="Aforo">
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="description" content="Compra entradas para los mejores conciertos y eventos en vivo">
+    <title>Aforo - Entradas de Conciertos</title>
+    <link rel="manifest" href="manifest.json">
+    <link rel="apple-touch-icon" href="icons/icon.svg">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container header-content">
+            <a href="#inicio" class="logo">
+                <i class="fa-solid fa-ticket"></i>
+                <span>Aforo</span>
+            </a>
+            <nav class="nav">
+                <a href="index.html">Inicio</a>
+                <a href="eventos.html">Todos los eventos</a>
+                <a href="#proximos">Próximos</a>
+                <a href="#contacto">Contacto</a>
+            </nav>
+            <button class="menu-toggle">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+        </div>
+    </header>
+
+    <section id="inicio" class="hero">
+        <div class="hero-overlay"></div>
+        <div class="stage-lights">
+            <div class="light light-1"></div>
+            <div class="light light-2"></div>
+            <div class="light light-3"></div>
+            <div class="light light-4"></div>
+            <div class="light light-5"></div>
+        </div>
+        <div class="confetti-container">
+            <div class="confetti"></div>
+            <div class="confetti"></div>
+            <div class="confetti"></div>
+            <div class="confetti"></div>
+            <div class="confetti"></div>
+            <div class="confetti"></div>
+            <div class="confetti"></div>
+            <div class="confetti"></div>
+            <div class="confetti"></div>
+            <div class="confetti"></div>
+        </div>
+        <div class="container hero-content">
+            <h1>Vive la Música en Vivo</h1>
+            <p>Descubre los mejores conciertos y asegura tus entradas antes de que se agoten</p>
+            <a href="#eventos" class="btn btn-primary">Eventos Destacados</a>
+        </div>
+    </section>
+
+    <section id="eventos" class="featured-events">
+        <div class="container">
+            <h2 class="section-title">Eventos Destacados</h2>
+            <div class="events-grid">
+                <article class="event-card">
+                    <div class="event-image">
+                        <img src="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?w=600&h=400&fit=crop" alt="Concierto">
+                        <span class="event-badge">Hot</span>
+                    </div>
+                    <div class="event-info">
+                        <span class="event-date"><i class="fa-regular fa-calendar"></i> 15 Mar 2026</span>
+                        <h3>The Weekend</h3>
+                        <p class="event-venue"><i class="fa-solid fa-location-dot"></i> Estadio Metropolitan</p>
+                        <div class="event-footer">
+                            <span class="event-price">Desde €85</span>
+                            <button class="btn btn-secondary">Comprar</button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="event-card">
+                    <div class="event-image">
+                        <img src="https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?w=600&h=400&fit=crop" alt="Concierto">
+                    </div>
+                    <div class="event-info">
+                        <span class="event-date"><i class="fa-regular fa-calendar"></i> 22 Mar 2026</span>
+                        <h3>Bad Bunny</h3>
+                        <p class="event-venue"><i class="fa-solid fa-location-dot"></i> Palau Sant Jordi</p>
+                        <div class="event-footer">
+                            <span class="event-price">Desde €120</span>
+                            <button class="btn btn-secondary">Comprar</button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="event-card">
+                    <div class="event-image">
+                        <img src="https://images.unsplash.com/photo-1501386761578-eac5c94b800a?w=600&h=400&fit=crop" alt="Concierto">
+                        <span class="event-badge">Nuevo</span>
+                    </div>
+                    <div class="event-info">
+                        <span class="event-date"><i class="fa-regular fa-calendar"></i> 5 Abr 2026</span>
+                        <h3>Harry Styles</h3>
+                        <p class="event-venue"><i class="fa-solid fa-location-dot"></i> Wizink Center</p>
+                        <div class="event-footer">
+                            <span class="event-price">Desde €95</span>
+                            <button class="btn btn-secondary">Comprar</button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="event-card">
+                    <div class="event-image">
+                        <img src="https://images.unsplash.com/photo-1429962714451-bb934ecdc4ec?w=600&h=400&fit=crop" alt="Concierto">
+                    </div>
+                    <div class="event-info">
+                        <span class="event-date"><i class="fa-regular fa-calendar"></i> 18 Abr 2026</span>
+                        <h3>Kendrick Lamar</h3>
+                        <p class="event-venue"><i class="fa-solid fa-location-dot"></i> Bernabéu</p>
+                        <div class="event-footer">
+                            <span class="event-price">Desde €110</span>
+                            <button class="btn btn-secondary">Comprar</button>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <section id="proximos" class="upcoming-events">
+        <div class="container">
+            <h2 class="section-title">Próximos Conciertos</h2>
+            <div class="upcoming-list">
+                <div class="upcoming-item">
+                    <div class="upcoming-date">
+                        <span class="day">28</span>
+                        <span class="month">Feb</span>
+                    </div>
+                    <div class="upcoming-info">
+                        <h3>Imagine Dragons</h3>
+                        <p>WiZink Center - Madrid</p>
+                    </div>
+                    <span class="upcoming-price">€75</span>
+                    <button class="btn btn-outline">Entradas</button>
+                </div>
+
+                <div class="upcoming-item">
+                    <div class="upcoming-date">
+                        <span class="day">10</span>
+                        <span class="month">Mar</span>
+                    </div>
+                    <div class="upcoming-info">
+                        <h3>Rosalía</h3>
+                        <p>Palau Sant Jordi - Barcelona</p>
+                    </div>
+                    <span class="upcoming-price">€90</span>
+                    <button class="btn btn-outline">Entradas</button>
+                </div>
+
+                <div class="upcoming-item">
+                    <div class="upcoming-date">
+                        <span class="day">15</span>
+                        <span class="month">Mar</span>
+                    </div>
+                    <div class="upcoming-info">
+                        <h3>Arctic Monkeys</h3>
+                        <p>Festival Mad Cool - Madrid</p>
+                    </div>
+                    <span class="upcoming-price">€65</span>
+                    <button class="btn btn-outline">Entradas</button>
+                </div>
+
+                <div class="upcoming-item">
+                    <div class="upcoming-date">
+                        <span class="day">22</span>
+                        <span class="month">Mar</span>
+                    </div>
+                    <div class="upcoming-info">
+                        <h3>Ed Sheeran</h3>
+                        <p>Estadio La Cartuja - Sevilla</p>
+                    </div>
+                    <span class="upcoming-price">€80</span>
+                    <button class="btn btn-outline">Entradas</button>
+                </div>
+
+                <div class="upcoming-item">
+                    <div class="upcoming-date">
+                        <span class="day">05</span>
+                        <span class="month">Abr</span>
+                    </div>
+                    <div class="upcoming-info">
+                        <h3>Bruno Mars</h3>
+                        <p>Estadio Metropolitan - Madrid</p>
+                    </div>
+                    <span class="upcoming-price">€130</span>
+                    <button class="btn btn-outline">Entradas</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="newsletter">
+        <div class="container newsletter-content">
+            <h2>No te pierdas ningún evento</h2>
+            <p>Suscríbete y recibe las últimas noticias y entradas antes que nadie</p>
+            <form class="newsletter-form">
+                <input type="email" placeholder="Tu correo electrónico" required>
+                <button type="submit" class="btn btn-primary">Suscribirse</button>
+            </form>
+        </div>
+    </section>
+
+    <footer id="contacto" class="footer">
+        <div class="container footer-content">
+            <div class="footer-section">
+                <a href="#inicio" class="logo">
+                    <i class="fa-solid fa-ticket"></i>
+                    <span>Aforo</span>
+                </a>
+                <p>Tu destino para las mejores entradas de conciertos y eventos en vivo.</p>
+                <div class="social-links">
+                    <a href="#"><i class="fa-brands fa-facebook"></i></a>
+                    <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                    <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#"><i class="fa-brands fa-youtube"></i></a>
+                </div>
+            </div>
+            <div class="footer-section">
+                <h4>Enlaces Rápidos</h4>
+                <a href="#inicio">Inicio</a>
+                <a href="#eventos">Eventos</a>
+                <a href="#proximos">Próximos</a>
+                <a href="#contacto">Contacto</a>
+            </div>
+            <div class="footer-section">
+                <h4>Ayuda</h4>
+                <a href="#">Preguntas Frecuentes</a>
+                <a href="#">Política de Devoluciones</a>
+                <a href="#">Términos y Condiciones</a>
+                <a href="#">Política de Privacidad</a>
+            </div>
+            <div class="footer-section">
+                <h4>Contacto</h4>
+                <p><i class="fa-solid fa-envelope"></i> info@ticketlive.com</p>
+                <p><i class="fa-solid fa-phone"></i> +34 900 123 456</p>
+                <p><i class="fa-solid fa-location-dot"></i> Madrid, España</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Aforo. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+    <script>
+        if ('serviceWorker' in navigator) {
+            navigator.serviceWorker.register('sw.js')
+                .then(reg => console.log('Service Worker registrado'))
+                .catch(err => console.log('Service Worker error:', err));
+        }
+    </script>
+</body>
+</html>
